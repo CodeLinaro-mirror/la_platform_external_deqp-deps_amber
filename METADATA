@@ -1,3 +1,15 @@
+name: "amber"
+description:
+    "Amber is a multi-API shader test framework."
+
 third_party {
+  identifier {
+    type: "Git"
+    value: "https://github.com/google/amber"
+    primary_source: true
+    version: "9482448393f3f1f75067cc6ba8ad77fda48691c6"
+  }
+  version: "9482448393f3f1f75067cc6ba8ad77fda48691c6"
+  last_upgrade_date { year: 2025 month: 12 day: 23 }
   license_type: NOTICE
 }
